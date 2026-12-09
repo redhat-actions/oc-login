@@ -1,5 +1,24 @@
 # oc-login Changelog
 
+## v2.0.2
+
+### CI & Infrastructure
+- Add workflow to auto-approve and auto-merge Dependabot PRs. [#95](https://github.com/redhat-actions/oc-login/pull/95)
+- Change Dependabot schedule from weekly to monthly.
+
+### Dependency Updates
+- Bump `js-yaml` from 5.2.2 to 5.5.0. [#98](https://github.com/redhat-actions/oc-login/pull/98), [#106](https://github.com/redhat-actions/oc-login/pull/106)
+- Bump `undici` from 6.28.0 to 6.29.1. [#94](https://github.com/redhat-actions/oc-login/pull/94), [#108](https://github.com/redhat-actions/oc-login/pull/108)
+- Bump `cross-spawn` from 7.0.6 to 7.1.2. [#114](https://github.com/redhat-actions/oc-login/pull/114)
+- Bump `minimatch` from 11.0.5 to 11.0.10. [#113](https://github.com/redhat-actions/oc-login/pull/113)
+- Bump `eslint` from 10.8.0 to 10.16.0. [#88](https://github.com/redhat-actions/oc-login/pull/88), [#96](https://github.com/redhat-actions/oc-login/pull/96), [#104](https://github.com/redhat-actions/oc-login/pull/104), [#111](https://github.com/redhat-actions/oc-login/pull/111)
+- Bump `typescript-eslint` from 8.68.0 to 8.74.0. [#91](https://github.com/redhat-actions/oc-login/pull/91), [#93](https://github.com/redhat-actions/oc-login/pull/93), [#100](https://github.com/redhat-actions/oc-login/pull/100), [#107](https://github.com/redhat-actions/oc-login/pull/107), [#109](https://github.com/redhat-actions/oc-login/pull/109)
+- Bump `@types/node` from 26.1.2 to 26.6.11. [#89](https://github.com/redhat-actions/oc-login/pull/89), [#92](https://github.com/redhat-actions/oc-login/pull/92), [#99](https://github.com/redhat-actions/oc-login/pull/99), [#105](https://github.com/redhat-actions/oc-login/pull/105), [#112](https://github.com/redhat-actions/oc-login/pull/112)
+- Bump `@redhat-actions/action-io-generator` from 1.5.0 to 1.6.0. [#90](https://github.com/redhat-actions/oc-login/pull/90)
+- Bump `vitest` from 4.1.11 to 5.1.2. [#87](https://github.com/redhat-actions/oc-login/pull/87), [#97](https://github.com/redhat-actions/oc-login/pull/97), [#110](https://github.com/redhat-actions/oc-login/pull/110)
+- Bump `@vitest/mocker` from 3.1.4 to 3.3.2. [#103](https://github.com/redhat-actions/oc-login/pull/103)
+- Bump `vite` from 6.3.2 to 7.1.2. [#102](https://github.com/redhat-actions/oc-login/pull/102)
+
 ## v2.0.1
 
 ### Fixes
